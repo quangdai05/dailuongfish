@@ -2,7 +2,7 @@
 // @name         DaiLuong Fishing
 // @namespace    https://dailuongfishing.app/
 // @version      3.2.1
-// @description  DaiLuong Fishing — key theo IP, giao diện đen trắng liquid glass.
+// @description  DaiLuong Fishing
 // @match        https://hocauphiho.app/*
 // @run-at       document-idle
 // @inject-into  page
